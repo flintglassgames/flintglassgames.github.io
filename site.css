@@ -12,8 +12,6 @@ a{color:var(--turq)}
 a:hover{color:var(--foam)}
 .wrap{max-width:46rem;margin:0 auto;padding:2.5rem 1.25rem 3rem}
 .lockup{display:block;width:100%;max-width:34rem;height:auto;margin:0 auto}
-.motto{text-align:center;font:800 1.9rem/1.1 "Big Shoulders Display",Impact,sans-serif;text-transform:uppercase;
-letter-spacing:.03em;margin:.5rem 0 .25rem}
 .lede{text-align:center;color:var(--muted);margin:0}
 .rule{display:flex;height:3px;margin:2.25rem 0}
 .rule span{flex:1}.rule span:first-child{background:var(--atlantic)}.rule span:last-child{background:var(--turq)}
